@@ -1,5 +1,5 @@
 <a href="https://tokscale.ai/u/nowhere-present">
-  <img src="https://raw.githubusercontent.com/nowhere-present/nowhere-present/main/assets/profile.svg?v=2aa7df2102fa" alt="hyunjae — AI coding activity, model mix, token usage, and Tokscale rank #158 by all-time tokens" width="1000">
+  <img src="https://raw.githubusercontent.com/nowhere-present/nowhere-present/main/assets/profile.svg?v=75f0b78049f2" alt="hyunjae — AI coding activity, model mix, token usage, and Tokscale rank #159 by all-time tokens" width="1000">
 </a>
 
 <p align="center">
